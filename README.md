@@ -4,6 +4,15 @@ A mobile-first Habit Tracker Progressive Web App built from a technical requirem
 
 The app allows users to sign up, log in, log out, create habits, edit habits, delete habits, complete habits for today, view streaks, persist state with localStorage, and run automated tests across unit, integration, and end-to-end levels.
 
+## Git Repo
+https://github.com/lordrock/stage3-tracker
+
+## Live Url
+https://stage3tracker.vercel.app/
+
+## Video Link URL
+https://drive.google.com/file/d/1_6xEiPA_TwUtsan3iEpOmv9Cytw8qCo2/view?usp=drive_link
+
 ## Tech Stack
 
 - Next.js App Router
@@ -109,6 +118,19 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+
+---
+
+## 2. Run all tests again
+
+Run these one after the other.
+
+### Unit tests
+
+```bash
+npm run test:unit
 
 ## Author
 
